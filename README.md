@@ -1,6 +1,6 @@
 # Wix Export tool
 
-This tool downloads the blog posts from a Wix site into a .csv file to aid in migration evaluation.
+This tool downloads the blog posts from a Wix site into a .csv file to aid in migration evaluation. Note that this version only outputs the excerpt not the full blog post content.
 
 Requirements:
 * Python 3
