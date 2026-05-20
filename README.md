@@ -1,4 +1,4 @@
-# Newspack Wix Export tool
+# Wix Export tool
 
 This tool downloads the blog posts from a Wix site into a .csv file to aid in migration evaluation.
 
